@@ -1462,3 +1462,49 @@ footer {
         padding: 28px;
     }
 }
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(120deg, #fff0e8, #f8d8c8);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-tag {
+    color: #a34f36;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #38251f;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #66534b;
+}
+
+.shop-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: #a34f36;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.shop-btn:hover {
+    background: #783923;
+}
+
